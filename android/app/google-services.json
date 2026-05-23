@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "224052111830",
+    "project_id": "rbhgx-store",
+    "storage_bucket": "rbhgx-store.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:224052111830:android:438d16ad6acc692d579c77",
+        "android_client_info": {
+          "package_name": "app.rbhdev.rbhgxstore"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAuMxBtb8ytrMOtJqbSs_m-pl5LujPUClY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

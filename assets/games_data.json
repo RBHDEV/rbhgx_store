@@ -1,0 +1,112 @@
+{
+  "games": [
+    {
+      "id": "game_001",
+      "title": "Elden Ring",
+      "description": "Rise, Tarnished, and be guided by grace to brandish the power of the Elden Ring and become an Elden Lord in the Lands Between. A vast world where open fields with a variety of situations and huge dungeons with complex and three-dimensional designs are seamlessly connected. As you explore, the joy of discovering unknown and overwhelming threats awaits you, leading to a high sense of accomplishment.",
+      "price_dzd": 4500,
+      "image_url": "https://images.unsplash.com/photo-1538481199705-c710c4e965fc?w=800&q=80",
+      "category": "RPG",
+      "rating": 4.9
+    },
+    {
+      "id": "game_002",
+      "title": "Cyberpunk 2077",
+      "description": "Cyberpunk 2077 is an open-world, action-adventure RPG set in the megalopolis of Night City, where you play as a cyberpunk mercenary wrapped up in a do-or-die fight for survival. Improved and featuring all-new free additional content, customize your character and playstyle as you take on jobs, build a reputation, and unlock upgrades.",
+      "price_dzd": 3800,
+      "image_url": "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=800&q=80",
+      "category": "Action RPG",
+      "rating": 4.5
+    },
+    {
+      "id": "game_003",
+      "title": "The Witcher 3: Wild Hunt",
+      "description": "You are Geralt of Rivia, mercenary monster slayer. Before you stands a war-torn, monster-infested continent you can explore at will. Your current contract? Tracking down the Child of Prophecy — a living weapon that can alter the shape of the world.",
+      "price_dzd": 2200,
+      "image_url": "https://images.unsplash.com/photo-1511512578047-dfb367046420?w=800&q=80",
+      "category": "RPG",
+      "rating": 4.9
+    },
+    {
+      "id": "game_004",
+      "title": "God of War Ragnarök",
+      "description": "From the marble and columns of ornate Olympus to the gritty forests, mountains, and caves of Pre-Viking Norse lore, this is a distinctly new realm with its own pantheon of creatures, monsters, and gods. Embark on an epic journey with Kratos and Atreus as they face the coming of Ragnarök.",
+      "price_dzd": 5200,
+      "image_url": "https://images.unsplash.com/photo-1552820728-8b83bb6b2b34?w=800&q=80",
+      "category": "Action",
+      "rating": 4.8
+    },
+    {
+      "id": "game_005",
+      "title": "Hollow Knight",
+      "description": "Beneath the fading town of Dirtmouth sleeps a vast, ancient kingdom. Many are drawn beneath the surface, searching for riches, or glory, or answers to old secrets. As the enigmatic Hollow Knight, you'll traverse the depths, unravel its mysteries and conquer its evils in this challenging 2D action-adventure.",
+      "price_dzd": 850,
+      "image_url": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=800&q=80",
+      "category": "Indie",
+      "rating": 4.7
+    },
+    {
+      "id": "game_006",
+      "title": "Red Dead Redemption 2",
+      "description": "America, 1899. The end of the wild west era has begun. After a robbery goes badly wrong in the western town of Blackwater, Arthur Morgan and the Van der Linde gang are forced to flee. With federal agents and bounty hunters closing in, the gang must rob, steal, and fight their way across America to survive.",
+      "price_dzd": 4100,
+      "image_url": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?w=800&q=80",
+      "category": "Adventure",
+      "rating": 4.9
+    },
+    {
+      "id": "game_007",
+      "title": "Hades",
+      "description": "Defy the god of the dead as you hack and slash out of the Underworld in this rogue-like dungeon crawler from the creators of Bastion and Transistor. You'll wield the powers and mythic weapons of Olympus to break free from the clutches of the god of the dead himself.",
+      "price_dzd": 1700,
+      "image_url": "https://images.unsplash.com/photo-1493711662062-fa541f7f3d24?w=800&q=80",
+      "category": "Roguelike",
+      "rating": 4.8
+    },
+    {
+      "id": "game_008",
+      "title": "Hogwarts Legacy",
+      "description": "Hogwarts Legacy is an immersive, open-world action RPG set in the world first introduced in the Harry Potter books. Embark on a journey through familiar and new locations as you explore and discover magical beasts, customize your character and craft potions, master spell casting, upgrade talents, and become the wizard you want to be.",
+      "price_dzd": 4900,
+      "image_url": "https://images.unsplash.com/photo-1614294149010-950b698f72c0?w=800&q=80",
+      "category": "RPG",
+      "rating": 4.6
+    },
+    {
+      "id": "game_009",
+      "title": "Sekiro: Shadows Die Twice",
+      "description": "Carve your own clever path to vengeance in an all-new adventure from developer FromSoftware. In Sekiro: Shadows Die Twice you are the \"one-armed wolf,\" a disgraced and disfigured warrior rescued from the brink of death. Bound to protect a young lord, you become the target of many vicious enemies.",
+      "price_dzd": 3500,
+      "image_url": "https://images.unsplash.com/photo-1542751110-97427bbecf20?w=800&q=80",
+      "category": "Action",
+      "rating": 4.7
+    },
+    {
+      "id": "game_010",
+      "title": "Minecraft",
+      "description": "Minecraft is a game about placing blocks and going on adventures. Explore randomly generated worlds and build amazing things from the simplest of homes to the grandest of castles. Play in Creative Mode with unlimited resources or mine deep into the world in Survival Mode.",
+      "price_dzd": 2100,
+      "image_url": "https://images.unsplash.com/photo-1587573089734-09cb69c0f2b4?w=800&q=80",
+      "category": "Sandbox",
+      "rating": 4.8
+    },
+    {
+      "id": "game_011",
+      "title": "Stardew Valley",
+      "description": "You've inherited your grandfather's old farm plot in Stardew Valley. Armed with hand-me-down tools and a few coins, you set out to begin your new life. Can you learn to live off the land and turn these overgrown fields into a thriving home? It won't be easy.",
+      "price_dzd": 750,
+      "image_url": "https://images.unsplash.com/photo-1560167164-616078ea282e?w=800&q=80",
+      "category": "Simulation",
+      "rating": 4.9
+    },
+    {
+      "id": "game_012",
+      "title": "DOOM Eternal",
+      "description": "Hell's armies have invaded Earth. Become the Slayer in an epic single-player campaign to conquer demons across dimensions and stop the final destruction of humanity. Experience the ultimate combination of speed and power as you rip and tear through demon hordes.",
+      "price_dzd": 2800,
+      "image_url": "https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=800&q=80",
+      "category": "FPS",
+      "rating": 4.6
+    }
+  ]
+}
